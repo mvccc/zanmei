@@ -1,0 +1,24 @@
+# MVCCC 主日敬拜 2026-11-22
+# Reconstructed from /Users/claw/Downloads/2026-11-22.key.
+# Use: make slides SUNDAY=2026-11-22 MASTER=mvccc_master_thanksgiving.pptx
+# Response 靈裡生活 uses lyric pages 1,2,7,8; omitted pages remain hidden.
+# Memory verse is Romans 12:3b only. Lookup requires a whole-verse citation.
+# After generation, set the memory slide citation to 羅馬書12:3b and text to:
+# 不要看自己過於所當看的；要照着神所分給各人信心的大小，看得合乎中道。
+# Keep the original closing 默禱 section.
+--hymns=002_你真偉大
+--hymns=5220_靈裡生活
+--hymns=不是我 乃是基督在我裡面活
+--choir=472_世界的光是耶穌
+--response=5220_靈裡生活@1,2,7,8
+--offering=488-1_獻上感恩的心
+--call_scripture=詩篇34:12-14
+--scripture=羅馬書12:1-16
+--memorize=羅馬書12:3
+--message=活祭操練場
+--messager=朱永韶牧師
+--post_offering_sections=洗禮見證
+--post_offering_sections=轉會禮
+--post_offering_sections=洗禮
+--post_offering_sections=頒發證書
+--communion=false

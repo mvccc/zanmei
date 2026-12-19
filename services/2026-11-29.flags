@@ -1,0 +1,18 @@
+# MVCCC 主日敬拜 2026-11-29
+# Source: 2026-11-29 主日敬拜程序 Rev 0.1.pdf
+# Program prints 更像我恩主 #243; the matching local hymn is #343.
+# 都歸耶穌(1) is provisionally interpreted as verse 1 plus refrain.
+# Omitted verses remain hidden.
+# Retain the original closing 默禱 section.
+--hymns=243_榮耀歸于天父
+--hymns=023_我的牧者
+--hymns=405_必有恩惠慈愛
+--choir=157_記念主名
+--response=343_更像我恩主
+--response=290_都歸耶穌@1,2
+--call_scripture=詩篇119:9-16
+--scripture=提摩太前書4:1-16
+--memorize=提摩太前書4:12
+--message=對提摩太的訓導
+--messager=孫通牧師
+--communion=false

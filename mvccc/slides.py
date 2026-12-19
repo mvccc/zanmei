@@ -40,6 +40,7 @@ flags.DEFINE_string("memorize", "", "The bible scripture to memorize")  # verse 
 
 flags.DEFINE_string("message", "", "The message")
 flags.DEFINE_string("messager", "", "The messager")
+flags.DEFINE_string("sermon_outline", "", "Markdown sermon outline; ## headings start slides after the speaker slide")
 
 flags.DEFINE_bool("communion", None, "Whether to have communion")
 
@@ -117,6 +118,10 @@ def _get_placeholder_by_type(container, placeholder_types: tuple[PP_PLACEHOLDER,
 def _get_body_font_color(template_name: str):
     """Get body text color based on template name."""
     # Known template colors
+    if "christmas" in template_name.lower():
+        return RGBColor.from_string("F1E2AC")
+    if "thanksgiving" in template_name.lower():
+        return RGBColor.from_string("800E02")
     if "modern_dark" in template_name.lower():
         return RGBColor.from_string("F6C453")  # Gold
     # Default to white for other dark templates
@@ -288,7 +293,7 @@ class Hymn:
         defaults = layout_body._element.xpath(".//a:defRPr[@sz]")
         font_size = int(defaults[0].get("sz")) / 100 if defaults else 76
         order = self.page_order if self.page_order is not None else list(range(1, len(self.lyrics) + 1))
-        if not order or any(page < 1 or page > len(self.lyrics) for page in order):
+        if any(page < 1 or page > len(self.lyrics) for page in order):
             raise ValueError(f"Invalid lyric page order for {self.filename}: {order}")
         omitted = [page for page in range(1, len(self.lyrics) + 1) if page not in order]
         for page, hidden in [(page, False) for page in order] + [(page, True) for page in omitted]:
@@ -486,6 +491,49 @@ class Blank:
         return ppt
 
 
+@attr.s
+class OutlinePage:
+    title: str = attr.ib()
+    lines: list[str] = attr.ib()
+
+    def add_to(self, ppt: Pptx) -> Pptx:
+        slide = ppt.slides.add_slide(_get_slide_layout(ppt, LAYOUT_NAME_SCRIPTURE))
+        title = _get_placeholder_by_type(slide, (PP_PLACEHOLDER.TITLE, PP_PLACEHOLDER.CENTER_TITLE))
+        body = _get_placeholder_by_type(slide, (PP_PLACEHOLDER.BODY,))
+        title.text = self.title
+        body.text = "\n".join(self.lines)
+        if "christmas" in FLAGS.master_pptx.lower():
+            # Keep sermon text clear of the Christmas ornaments at both edges.
+            for holder in (title, body):
+                holder.left = Inches(1.8)
+                holder.width = ppt.slide_width - Inches(3.3)
+            title.top = Inches(0.3)
+            title.height = Inches(1.0)
+            body.top = Inches(1.55)
+            body.height = ppt.slide_height - Inches(2.0)
+        body.text_frame.auto_size = MSO_AUTO_SIZE.TEXT_TO_FIT_SHAPE
+        body.text_frame.word_wrap = True
+        apply_font_style(title.text_frame, font_size=Pt(42), alignment=PP_ALIGN.CENTER)
+        apply_font_style(body.text_frame, font_size=Pt(40), alignment=PP_ALIGN.LEFT)
+        for holder in (title, body):
+            for paragraph in holder.text_frame.paragraphs:
+                for run in paragraph.runs:
+                    run.font.color.rgb = _get_body_font_color(FLAGS.master_pptx)
+        return ppt
+
+
+def read_sermon_outline(path: str) -> list[OutlinePage]:
+    pages: list[OutlinePage] = []
+    for line in Path(path).read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            pages.append(OutlinePage(line[3:].strip(), []))
+        elif line.strip() and not line.startswith("# "):
+            if not pages:
+                raise ValueError("Sermon outline content must follow a ## slide heading")
+            pages[-1].lines.append(line.rstrip())
+    return pages
+
+
 def mvccc_slides(
     hymns: list[str],
     scripture: str | list[str],
@@ -498,6 +546,7 @@ def mvccc_slides(
     offering: list[str],
     post_offering_sections: list[str],
     communion: bool,
+    sermon_outline: str = "",
 ) -> list[Any]:
     scripture = _join_scripture_citations(scripture)
     slides: list[Any] = [
@@ -536,6 +585,9 @@ def mvccc_slides(
         slides.append(hymn)
 
     slides.append(Teaching("信息", f"「{message}」", f"{messager}"))
+
+    if sermon_outline:
+        slides.extend(read_sermon_outline(sermon_outline))
 
     slides.append(Section("回  應"))
     for kw in response:
@@ -609,6 +661,7 @@ def main(argv):
         offering=FLAGS.offering,
         post_offering_sections=FLAGS.post_offering_sections,
         communion=FLAGS.communion,
+        sermon_outline=FLAGS.sermon_outline,
     )
     master = Presentation(FLAGS.master_pptx)
     ppt = to_pptx(slides, master)

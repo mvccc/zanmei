@@ -1,0 +1,18 @@
+# MVCCC 主日敬拜 2026-12-13
+# Source: 2026-12-13 主日敬拜程序 Rev 1.0.pdf
+# Master: mvccc_master_keynote_blue.pptx
+# 我奉獻所有: verses 1 and 4 with refrains; omitted verses remain hidden.
+# Choir medley: user-supplied bilingual lyrics, 18 pages, at most 4 lines each.
+# Retain the original closing 默禱 section.
+--hymns=117_普世歡騰
+--hymns=136_齊來宗主信徒
+--hymns=472_世界的光是耶穌
+--choir=神羔羊 - 祢真偉大
+--response=343_更像我恩主
+--offering=287_我奉獻所有@1,2,7,8
+--call_scripture=詩篇93:1-5
+--scripture=提摩太前書5:1-6:2
+--memorize=提摩太前書5:1-2
+--message=教會中不同的族群
+--messager=孫通牧師
+--communion=false

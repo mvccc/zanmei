@@ -1,0 +1,22 @@
+# MVCCC 主日敬拜 2026-11-08
+# Source: 2026-11-08 主日敬拜程序 Rev 0.1.pdf
+# Singing order follows Edward’s supplied lyrics; omitted verses remain hidden.
+# Memory verse is 3:15b only. The lookup requires a whole-verse citation.
+# After generation, set the memory slide citation to 提摩太前書3:15b and text to:
+# 這家就是永生神的教會、真理的柱石和根基。
+# Program title 我奇妙的救主 uses the existing resource 263_我奇妙救主.
+# Offering: 我奇妙的救主, verses 2 and 3. No communion.
+# Retain the original closing 默禱 section.
+
+--choir=254_讚美！讚美！
+--hymns=讓讚美飛揚@1,2,3,4,1,2,3,4,1,2,3,4,3,4
+--hymns=342_主，我願像祢@1,2,3,4,5,6
+--hymns=2012_坐在寶座上聖潔羔羊@1,2,3,1,2,3,3
+--response=2012_坐在寶座上聖潔羔羊@1,2,3,3
+--offering=263_我奇妙救主@3,4,5,6
+--call_scripture=詩篇24:3-6
+--scripture=提摩太前書3:1-16
+--memorize=提摩太前書3:15
+--message=教會的領袖
+--messager=孫通牧師
+--communion=false

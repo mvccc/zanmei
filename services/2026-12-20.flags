@@ -1,0 +1,23 @@
+# MVCCC 主日敬拜 2026-12-20
+# Source: 2026-12-20 主日敬拜程序 Rev 0.1.pdf
+# Master: mvccc_master_christmas.pptx
+# 聖誕佳音: verses 1,2,3,4 (complete hymn).
+# 這一生最美的祝福: whole song twice, chorus once, ending once.
+# Confirmed ending: 走在高山深谷 / 祂會伴我同行 / 我知道這是最美的祝福.
+# 獻上感恩的心（1）: confirmed first lyric page only.
+# Insert 聖誕的記號.大綱.docx after the sermon title/speaker slide.
+# No communion listed; retain original closing 默禱.
+--hymns=119_聽啊天使高聲唱
+--hymns=115_聖誕佳音
+--hymns=5024_這一生最美的祝福@1,2,3,4,1,2,3,4,3,4,4
+--choir=135_請聽天使在高唱
+--response=123_是何嬰孩
+--offering=488-1_獻上感恩的心@1
+--call_scripture=以賽亞書9:6-7
+--scripture=路加福音2:8-14
+--memorize=路加福音2:12
+--message=聖誕的記號
+--messager=關國瑞牧師
+--communion=false
+
+--sermon_outline=services/2026-12-20-outline.md
