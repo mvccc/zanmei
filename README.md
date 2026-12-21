@@ -65,6 +65,19 @@ uv run python -m bible.scripture --bible_citations 羅馬書12：1-2
   2 不要效法這個世界．只要心意更新而變化、叫你們察驗何為　神的善良、純全可喜悅的旨意。
 ```
 
+### 英文聖經 ESV 查詢
+
+```bash
+$ make scripture_esv VERSES="John 3:16"
+$ make scripture_esv VERSES="1 John 3:16-18"
+$ make scripture_esv VERSES="約翰福音3:16;羅馬書8:28"
+$ make scripture VERSES="John 3:16-18" BIBLE_SOURCE=esv
+```
+
+可直接使用中文或英文書名（包括 `1 John` 這類帶數字的書名）。ESV 經文按需要從
+esv.org 取得，並快取在 `download/esv/cache.json`；刪除此檔即可重新取得。引用 ESV
+時，請遵守 Crossway 的使用指引（一般為不超過 500 節），並在簡報上註明 (ESV)。
+
 ## 教會聖詩 Hymns for God's People
 
 * https://www.izanmei.cc/songbook/hymns-for-gods-people.html

@@ -1,11 +1,13 @@
 ---
 name: slides
-description: "Generate MVCCC Sunday service PowerPoint and Keynote slides from a worship program PDF. Parses the PDF to extract hymns, scripture, message info, creates a .flags file, runs make slides, and converts to .key."
+description: "Generate MVCCC Sunday service PowerPoint and Keynote slides from a worship program PDF. Parses the PDF to extract hymns, scripture, message info, creates a .flags file, runs make slides, and converts to .key. Includes 和合本 and ESV scripture lookup."
 when_to_use: "When the user provides a Sunday worship program PDF and wants slides generated."
 argument-hint: "<path-to-pdf>"
 arguments: [pdf_path]
 allowed-tools:
   - Bash(make slides *)
+  - Bash(make scripture *)
+  - Bash(make scripture_esv *)
   - Bash(osascript *)
   - Bash(ls *)
   - Read
@@ -43,6 +45,15 @@ Given a worship program PDF at `$pdf_path`, generate the Sunday service slides (
    **Hymn number mapping**: The PDF shows hymn numbers like `#2`, `#213`. Map these to the flag format `{number}_{title}` (e.g., `--hymns=2_祢真偉大`). If no number is shown, use just the title.
 
    **Response hymn verses**: If the PDF specifies particular verses like `為主而活(1, 3)`, note this but include all verses in the flag (the slide generator handles full hymns). Mention to the user which verses were specified.
+
+   **Scripture lookup**: When you need the actual verse text, query it directly instead of
+   relying on memory:
+   - 和合本 (default): `make scripture VERSES="約翰福音3:16"`
+   - ESV: `make scripture_esv VERSES="John 3:16"` (Chinese citations such as
+     `約翰福音3:16` and numbered English books such as `1 John 3:16-18` also work)
+   - ESV text is fetched from esv.org on demand and cached in
+     `download/esv/cache.json`. Include the `(ESV)` credit on any slide or document
+     that quotes it.
 
 5. **Generate the PPTX**:
    ```

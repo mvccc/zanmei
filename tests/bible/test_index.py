@@ -109,3 +109,21 @@ def test_parse_citations():
             )
         ]
     )
+
+
+def test_parse_english_and_numbered_book_citations():
+    r = parse_citations("1 John 3:16-18; 4:7")
+    assert list(r) == ["1John3:16-18", "1John4:7"]
+    assert r["1John3:16-18"].book == "1John"
+    assert r["1John3:16-18"].citations[0].start == VerseLoc(3, 16)
+    assert r["1John3:16-18"].citations[0].end == VerseLoc(3, 18)
+    assert r["1John4:7"].book == "1John"
+    assert r["1John4:7"].citations[0].start == VerseLoc(4, 7)
+
+    r = parse_citations("Psalm 23:1-2")
+    assert r["Psalm23:1-2"].book == "Psalm"
+
+    # A verse-only continuation must still inherit the previous book.
+    r = parse_citations("約翰福音3:16;1:2")
+    assert list(r) == ["約翰福音3:16", "約翰福音1:2"]
+    assert r["約翰福音1:2"].citations[0].start == VerseLoc(1, 2)

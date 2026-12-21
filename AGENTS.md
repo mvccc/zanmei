@@ -128,7 +128,13 @@ make scripture VERSES="羅馬書12:1-2"
 
 # Compare translations
 make scripture_compare VERSES="約翰福音3:16"
+
+# ESV (English Standard Version; Chinese or English citations)
+make scripture_esv VERSES="John 3:16"
+make scripture_esv VERSES="1 John 3:16-18"
 ```
+
+ESV passages are fetched on demand from esv.org and cached in `download/esv/cache.json`.
 
 ### Downloading Hymn Resources
 

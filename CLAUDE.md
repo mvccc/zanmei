@@ -29,6 +29,7 @@ make pptx_to_text PPTX=path.pptx # Extract text from PPTX
 # Scripture lookup
 make scripture VERSES="羅馬書12:1-2"
 make scripture_compare           # Compare Bible sources
+make scripture_esv VERSES="John 3:16"  # ESV (also accepts Chinese citations)
 
 # Download hymn resources
 make download                    # All sources

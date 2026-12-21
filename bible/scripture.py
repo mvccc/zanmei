@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 
 import re
+import sys
 import warnings
 from collections import OrderedDict, defaultdict
 from collections.abc import Generator
 from functools import lru_cache
 from pathlib import Path
-from typing import IO, NamedTuple
+from typing import IO
 from zipfile import ZipFile
 
 import attr
@@ -14,21 +15,16 @@ import pandas as pd
 from absl import app, flags, logging as log
 from bs4 import BeautifulSoup
 
+from bible.esv import EsvBible
 from bible.index import BookCitations, VerseLoc, parse_citations
+from bible.types import BibleVerse
 
 FLAGS = flags.FLAGS
 
 
 flags.DEFINE_string("bible_text", "download/CMNUNV.epub", "see Makefile for source of download")
-flags.DEFINE_string("bible_source", "bible.cloud", "[ibibles.net, bible.cloud]")
+flags.DEFINE_string("bible_source", "bible.cloud", "[ibibles.net, bible.cloud, esv]")
 flags.DEFINE_string("bible_word_god", "\u3000神", "\u3000神 or 上帝")
-
-
-class BibleVerse(NamedTuple):
-    book: str
-    chapter: int
-    verse: int
-    text: str
 
 
 @attr.s
@@ -207,12 +203,14 @@ def from_bible_cloud(filename: str) -> Bible:
 
 
 @lru_cache
-def scripture(filename=None, source=None) -> Bible:
-    if filename is None:
-        filename = FLAGS.bible_text
+def scripture(filename=None, source=None) -> Bible | EsvBible:
     if source is None:
         source = FLAGS.bible_source
 
+    if source == "esv":
+        return EsvBible()
+    if filename is None:
+        filename = FLAGS.bible_text
     return {"ibibles.net": from_ibibles_net, "bible.cloud": from_bible_cloud}[source](filename)
 
 
@@ -223,8 +221,10 @@ if __name__ == "__main__":
         book_citation_list = list(parse_citations(FLAGS.bible_citations).items())
         bible = scripture()
         result = bible.search(book_citation_list)
-        for _loc, verses in result.items():
-            for _v in verses:
-                pass
+        for loc, verses in result.items():
+            sys.stdout.write(f"{loc}\n")
+            for verse in verses:
+                sys.stdout.write(f"{verse.verse:>3d} {verse.text}\n")
+            sys.stdout.write("\n")
 
     app.run(main)

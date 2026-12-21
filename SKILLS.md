@@ -32,7 +32,7 @@ make slides SUNDAY=2024-03-24
 
 ## Scripture Lookup
 
-Retrieve Bible verses by Chinese citation with support for verse ranges and multiple passages.
+Retrieve Bible verses by Chinese or English citation with support for verse ranges and multiple passages.
 
 **Usage:**
 ```bash
@@ -47,6 +47,13 @@ make scripture VERSES="約翰福音3:16;14:6"
 
 # Compare translations
 make scripture_compare VERSES="約翰福音3:16"
+
+# ESV (English Standard Version)
+make scripture_esv VERSES="John 3:16"
+make scripture_esv VERSES="約翰福音3:16;14:6"
+
+# Or select the source explicitly
+make scripture VERSES="1 John 3:16-18" BIBLE_SOURCE=esv
 ```
 
 **Supported citation formats:**
@@ -55,10 +62,12 @@ make scripture_compare VERSES="約翰福音3:16"
 - Cross-chapter range: `詩篇23:1-24:10`
 - Multiple in same book: `羅馬書12:1-2,9-13`
 - Multiple books: `約翰福音3:16;羅馬書8:28`
+- English citations: `John 3:16`, `1 John 3:16-18`, `Psalm 23:1-3`
 
 **Bible sources:**
 - `bible.cloud` (default) - CMNUNV.epub
 - `ibibles.net` - Alternative source
+- `esv` - English Standard Version, fetched chapter-by-chapter from esv.org and cached in `download/esv/cache.json`
 
 ---
 

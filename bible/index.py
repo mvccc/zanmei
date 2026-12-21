@@ -43,7 +43,9 @@ def parse_citations(citations: str) -> dict[str, BookCitations]:
         )
 
         # 1. book
-        m = re.search(r"^(?P<book>[^0-9 ]+)\s*", book_cites)
+        # Book names are letters (including CJK); an optional leading 1-3
+        # supports English numbered books such as "1 John" / "1John".
+        m = re.search(r"^(?P<book>(?:[1-3])?[^\W\d_]+)\s*", book_cites)
         if m:
             book = m.group("book")
             cites_start = len(book)

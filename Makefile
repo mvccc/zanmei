@@ -104,13 +104,22 @@ jupyter:
 
 #-------------------------------------------------------------------------------
 VERSES := 約翰福音3:16
+BIBLE_SOURCE ?= bible.cloud
 
 .PHONY: scripture
 scripture:
 ifdef VERSES
-	$(PYTHON) -m bible.scripture --bible_citations "$(VERSES)"
+	$(PYTHON) -m bible.scripture --bible_source=$(BIBLE_SOURCE) --bible_citations "$(VERSES)"
 else
-	$(PYTHON) -m bible.scripture
+	$(PYTHON) -m bible.scripture --bible_source=$(BIBLE_SOURCE)
+endif
+
+.PHONY: scripture_esv
+scripture_esv:
+ifdef VERSES
+	$(PYTHON) -m bible.scripture --bible_source=esv --bible_citations "$(VERSES)"
+else
+	$(PYTHON) -m bible.scripture --bible_source=esv
 endif
 
 .PHONY: scripture_compare
