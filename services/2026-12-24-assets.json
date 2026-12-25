@@ -1,0 +1,1244 @@
+{
+  "songs": {
+    "what_child": [
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "en": "What child is this, who, laid to rest,",
+            "zh": "這位奇妙嬰孩是誰"
+          },
+          {
+            "en": "On Mary’s lap is sleeping?",
+            "zh": "安臥馬利亞懷中"
+          }
+        ],
+        "source_slide": 15
+      },
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "en": "Whom angels greet with anthems sweet,",
+            "zh": "夜半降生天使歌頌"
+          },
+          {
+            "en": "While shepherds watch are keeping?",
+            "zh": "牧人們驚奇歡騰"
+          }
+        ],
+        "source_slide": 16
+      },
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "en": "This, this is Christ the King,",
+            "zh": "這是基督我王"
+          },
+          {
+            "en": "Whom shepherds guard and angels sing:",
+            "zh": "天使頌揚牧人歡欣"
+          }
+        ],
+        "source_slide": 17
+      },
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "en": "Haste, haste to bring Him laud,",
+            "zh": "快來歡呼敬拜"
+          },
+          {
+            "en": "The Babe, the son of Mary.",
+            "zh": "馬利亞懷中聖嬰"
+          }
+        ],
+        "source_slide": 18
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "en": "Why lies He in such mean estate,",
+            "zh": "為何看來窮苦微賤"
+          },
+          {
+            "en": "Where ox and ass are feeding?",
+            "zh": "牛馬就在祂旁邊"
+          }
+        ],
+        "source_slide": 19
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "en": "Good Christian, fear: for sinners here.",
+            "zh": "應當敬畏 應當敬畏"
+          },
+          {
+            "en": "The silent Word is pleading.",
+            "zh": "聖道贖罪到人間"
+          }
+        ],
+        "source_slide": 20
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "en": "This, this is Christ the King,",
+            "zh": "這是基督我王"
+          },
+          {
+            "en": "Whom shepherds guard and angels sing:",
+            "zh": "天使頌揚牧人歡欣"
+          }
+        ],
+        "source_slide": 21
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "en": "Haste, haste to bring Him laud,",
+            "zh": "快來歡呼敬拜"
+          },
+          {
+            "en": "The Babe, the son of Mary.",
+            "zh": "馬利亞懷中聖嬰"
+          }
+        ],
+        "source_slide": 22
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "en": "So bring Him incense, gold, and myrrh,",
+            "zh": "獻上乳香 沒藥 黃金"
+          },
+          {
+            "en": "Come peasant, king, to own Him;",
+            "zh": "眾人當齊來拜祂"
+          }
+        ],
+        "source_slide": 23
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "en": "The King of kings salvation brings,",
+            "zh": "萬王之王帶來救恩"
+          },
+          {
+            "en": "Let loving hearts enthrone Him.",
+            "zh": "應當傾心接待祂"
+          }
+        ],
+        "source_slide": 24
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "en": "This, this is Christ the King,",
+            "zh": "這是基督我王"
+          },
+          {
+            "en": "Whom shepherds guard and angels sing:",
+            "zh": "天使頌揚牧人歡欣"
+          }
+        ],
+        "source_slide": 25
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "en": "Haste, haste to bring Him laud,",
+            "zh": "快來歡呼敬拜"
+          },
+          {
+            "en": "The Babe, the son of Mary.",
+            "zh": "馬利亞懷中聖嬰"
+          }
+        ],
+        "source_slide": 26
+      }
+    ],
+    "hark": [
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "en": "Hark! The herald angels sing,",
+            "zh": "聽啊，天使高聲唱"
+          },
+          {
+            "en": "“Glory to the newborn King:",
+            "zh": "『榮耀歸於新生王！』"
+          }
+        ],
+        "source_slide": 35
+      },
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "en": "Peace on earth, and mercy mild,",
+            "zh": "恩典臨地平安到"
+          },
+          {
+            "en": "God  and sinners reconciled!”",
+            "zh": "神人此後能和好"
+          }
+        ],
+        "source_slide": 36
+      },
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "en": "Joyful, all ye nations, rise,",
+            "zh": "興起地上眾生靈"
+          },
+          {
+            "en": "Join the triumph of the skies;",
+            "zh": "響應天上讚美聲"
+          }
+        ],
+        "source_slide": 37
+      },
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "en": "With the angelic host proclaim,",
+            "zh": "天唱地和樂歡騰"
+          },
+          {
+            "en": "“Christ is born in Bethlehem!”",
+            "zh": "『基督降生伯利恆』"
+          }
+        ],
+        "source_slide": 38
+      },
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "en": "Hark! The herald angels sing,",
+            "zh": "聽啊，天使高聲唱"
+          },
+          {
+            "en": "“Glory to the newborn King.”",
+            "zh": "『榮耀歸於新生王。』"
+          }
+        ],
+        "source_slide": 39
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "en": "Christ, by highest heaven adored;",
+            "zh": "基督本有神形像"
+          },
+          {
+            "en": "Christ, the ever lasting Lord!",
+            "zh": "基督原是永遠王"
+          }
+        ],
+        "source_slide": 40
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "en": "Late in time behold Him come,",
+            "zh": "竟在末世從天降"
+          },
+          {
+            "en": "Offspring of the Virgin’s womb.",
+            "zh": "藉童女生成人樣"
+          }
+        ],
+        "source_slide": 41
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "en": "Veiled in flesh the God-head see;",
+            "zh": "神性穿上血肉體"
+          },
+          {
+            "en": "Hail th’ incarnate Deity,",
+            "zh": "道成肉身何奧秘"
+          }
+        ],
+        "source_slide": 42
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "en": "Pleased as man with men to dwell,",
+            "zh": "甘願作人同人住"
+          },
+          {
+            "en": "Jesus, our Emmanuel.",
+            "zh": "以馬內利是耶穌"
+          }
+        ],
+        "source_slide": 43
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "en": "Hark! The herald angels sing,",
+            "zh": "聽啊，天使高聲唱"
+          },
+          {
+            "en": "“Glory to the newborn King.”",
+            "zh": "『榮耀歸於新生王。』"
+          }
+        ],
+        "source_slide": 44
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "en": "Hail the heaven-born Prince of Peace!",
+            "zh": "歡迎天來和平王"
+          },
+          {
+            "en": "Hail the Sun of Righteousness!",
+            "zh": "歡迎公義的太陽"
+          }
+        ],
+        "source_slide": 45
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "en": "Light and life to all He brings,",
+            "zh": "帶來生命與亮光"
+          },
+          {
+            "en": "Risen with healing in His wings.",
+            "zh": "使人復活醫人傷"
+          }
+        ],
+        "source_slide": 46
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "en": "Mild He lays His glory by,",
+            "zh": "虛己撇下祂榮光"
+          },
+          {
+            "en": "Born that man no more may die;",
+            "zh": "降生救人免死亡"
+          }
+        ],
+        "source_slide": 47
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "en": "Born to raise the sons of earth,",
+            "zh": "降生使人得重生"
+          },
+          {
+            "en": "Born to give them second birth.",
+            "zh": "降生使人能高升"
+          }
+        ],
+        "source_slide": 48
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "en": "Hark! The herald angels sing,",
+            "zh": "聽啊，天使高聲唱"
+          },
+          {
+            "en": "“Glory to the newborn King.”",
+            "zh": "『榮耀歸於新生王。』"
+          },
+          {
+            "en": "Amen.",
+            "zh": "阿門。"
+          }
+        ],
+        "source_slide": 49
+      }
+    ],
+    "o_holy_night": [
+      {
+        "verse": "Intro",
+        "pairs": [
+          {
+            "en": "Fall on your knees before the Lord most holy",
+            "zh": "恭敬崇拜至高聖潔的救主"
+          },
+          {
+            "en": "O night divine O night when Christ was born",
+            "zh": "啊 聖善夜 聖夜 基督降生"
+          },
+          {
+            "en": "O night divine O night divine",
+            "zh": "啊 聖善夜 聖夜 啊 聖善夜"
+          }
+        ],
+        "source_slide": 75
+      },
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "en": "O holy night! The stars are brightly shining",
+            "zh": "啊 聖善夜 眾星照耀極光明"
+          },
+          {
+            "en": "It is the night of the dear Savior's birth",
+            "zh": "今夜良辰親愛救主降生"
+          }
+        ],
+        "source_slide": 76
+      },
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "en": "Long lay the world in sin and darkness pining",
+            "zh": "世人沉淪 全地已罪惡貫盈"
+          },
+          {
+            "en": "Till He appeared, gift of infinite worth",
+            "zh": "直到主來靈魂自覺奇珍"
+          }
+        ],
+        "source_slide": 77
+      },
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "en": "Behold the Babe in yonder manger lowly",
+            "zh": "聖嬰耶穌卑微馬棚裡安歇"
+          },
+          {
+            "en": "Tis God's own Son come down in human form",
+            "zh": "道成肉身降臨人世間"
+          }
+        ],
+        "source_slide": 78
+      },
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "en": "Fall on your knees before the Lord most holy",
+            "zh": "恭敬崇拜至高聖潔的救主"
+          },
+          {
+            "en": "O night divine O night when Christ was born",
+            "zh": "啊 聖善夜 聖夜 基督降生"
+          },
+          {
+            "en": "O night divine O night divine",
+            "zh": "啊 聖善夜 聖夜 啊 聖善夜"
+          }
+        ],
+        "source_slide": 79
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "en": "With humble hearts we bow in adoration",
+            "zh": "虔卑俯伏 恭敬崇拜聖嬰孩"
+          },
+          {
+            "en": "Before this Child, gift of God's matchless love",
+            "zh": "是神所賜無限慈愛禮物"
+          }
+        ],
+        "source_slide": 80
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "en": "Sent from on high to purchase our salvation",
+            "zh": "賜我救恩 親自為我還罪債"
+          },
+          {
+            "en": "That we might dwell with Him ever above",
+            "zh": "使我將來與祂永遠同住"
+          }
+        ],
+        "source_slide": 81
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "en": "What grace untold to leave the bliss of glory",
+            "zh": "何等恩典榮耀無比的福氣"
+          },
+          {
+            "en": "And die for sinners guilty and forlorn",
+            "zh": "為救罪人救主孤單受死"
+          }
+        ],
+        "source_slide": 82
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "en": "Fall on your knees repeat the wondrous story",
+            "zh": "恭敬崇拜高聲傳講主的故事"
+          },
+          {
+            "en": "O night divine O night when Christ was born",
+            "zh": "啊 聖善夜 聖夜 基督降生"
+          },
+          {
+            "en": "O night divine O night divine O night divine",
+            "zh": "啊 聖善夜 聖夜 啊 聖善夜"
+          }
+        ],
+        "source_slide": 83
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "en": "O day of joy, when in eternal splendor",
+            "zh": "何等快樂 燦爛光明的日子"
+          },
+          {
+            "en": "He shall return in His glory to reign",
+            "zh": "祂必再來 榮耀的掌王權"
+          }
+        ],
+        "source_slide": 84
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "en": "When ev'ry tongue due praise to Him shall render",
+            "zh": "眾口同聲 讚美稱頌主恩賜"
+          },
+          {
+            "en": "His pow'r and might to all nations proclaim!",
+            "zh": "祂有權能 全地都當宣傳"
+          }
+        ],
+        "source_slide": 85
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "en": "A thrill of hope our longing hearts rejoices",
+            "zh": "困倦世人驟獲希望真高興"
+          },
+          {
+            "en": "For soon shall dawn that glad eternal morn",
+            "zh": "因為迎接一榮耀的清晨"
+          }
+        ],
+        "source_slide": 86
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "en": "Fall on your knees! with joy lift up your voices!",
+            "zh": "恭敬崇拜高唱快樂的詩歌"
+          },
+          {
+            "en": "O night divine O night when Christ was born",
+            "zh": "啊 聖善夜 聖夜 基督降生"
+          },
+          {
+            "en": "O night divine O night divine O night divine",
+            "zh": "啊 聖善夜 聖夜 啊 聖善夜"
+          }
+        ],
+        "source_slide": 87
+      }
+    ],
+    "joy": [
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "zh": "普世歡騰 救主下降",
+            "en": "Joy to the world, the Lord is come"
+          },
+          {
+            "zh": "大地接她君王",
+            "en": "Let Earth receive her King"
+          }
+        ],
+        "source_slide": 133
+      },
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "zh": "惟願眾心 預備地方",
+            "en": "Let every heart prepare Him room"
+          },
+          {
+            "zh": "諸天萬物歌唱",
+            "en": "And Heaven and nature sing"
+          }
+        ],
+        "source_slide": 134
+      },
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "zh": "諸天萬物歌唱",
+            "en": "And Heaven and nature sing"
+          },
+          {
+            "zh": "諸天 諸天萬物歌唱",
+            "en": "And Heaven, and Heaven, and nature sing"
+          }
+        ],
+        "source_slide": 135
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "zh": "普世歡騰 主治萬方",
+            "en": "Joy to the Earth, the Savior reigns"
+          },
+          {
+            "zh": "民眾都當歌唱",
+            "en": "Let men their songs employ"
+          }
+        ],
+        "source_slide": 136
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "zh": "沃野洪濤 山石平原",
+            "en": "While fields and floods, rocks, hills and plains"
+          },
+          {
+            "zh": "響應歌聲嘹亮",
+            "en": "Repeat the sounding joy"
+          }
+        ],
+        "source_slide": 137
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "zh": "響應歌聲嘹亮",
+            "en": "Repeat the sounding joy"
+          },
+          {
+            "zh": "響應 響應歌聲嘹亮",
+            "en": "Repeat, repeat, the sounding joy"
+          }
+        ],
+        "source_slide": 138
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "zh": "罪惡憂愁 不容再長",
+            "en": "No more let sins and sorrows grow"
+          },
+          {
+            "zh": "世途荊棘消亡",
+            "en": "Nor thorns infest the ground"
+          }
+        ],
+        "source_slide": 139
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "zh": "化詛為恩　無遠弗達",
+            "en": "He comes to make His blessings flow"
+          },
+          {
+            "zh": "到處主澤流長",
+            "en": "Far as the curse is found"
+          }
+        ],
+        "source_slide": 140
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "zh": "到處主澤流長",
+            "en": "Far as the curse is found"
+          },
+          {
+            "zh": "到處 到處主澤流長",
+            "en": "Far as, far as the curse is found"
+          }
+        ],
+        "source_slide": 141
+      },
+      {
+        "verse": "4",
+        "pairs": [
+          {
+            "zh": "主藉真理 恩治萬方",
+            "en": "He rules the world with truth and grace"
+          },
+          {
+            "zh": "要使萬邦證明",
+            "en": "And makes the nations prove"
+          }
+        ],
+        "source_slide": 142
+      },
+      {
+        "verse": "4",
+        "pairs": [
+          {
+            "zh": "我主公義 無限光榮",
+            "en": "The glories of His righteousness"
+          },
+          {
+            "zh": "主愛奇妙莫名",
+            "en": "And wonders of His love"
+          }
+        ],
+        "source_slide": 143
+      },
+      {
+        "verse": "4",
+        "pairs": [
+          {
+            "zh": "主愛奇妙莫名",
+            "en": "And wonders of His love"
+          },
+          {
+            "zh": "主愛 主愛奇妙莫名",
+            "en": "And wonders, wonders of His love"
+          }
+        ],
+        "source_slide": 144
+      }
+    ],
+    "faithful": [
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "en": "O come, all ye faithful,",
+            "zh": "齊來，忠信聖徒"
+          },
+          {
+            "en": "joyful and triumphant,",
+            "zh": "大家喜樂盈盈"
+          }
+        ],
+        "source_slide": 161
+      },
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "en": "O come ye,",
+            "zh": "齊來，一齊來"
+          },
+          {
+            "en": "O come ye to Bethlehem.",
+            "zh": "大家上伯利恆"
+          }
+        ],
+        "source_slide": 162
+      },
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "en": "Come and behold Him,",
+            "zh": "來朝見聖嬰"
+          },
+          {
+            "en": "born the King of angels,",
+            "zh": "天使君王降生"
+          }
+        ],
+        "source_slide": 163
+      },
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "en": "O come let us adore Him!",
+            "zh": "齊來崇拜我救主"
+          },
+          {
+            "en": "O come let us adore Him!",
+            "zh": "齊來崇拜我救主"
+          }
+        ],
+        "source_slide": 164
+      },
+      {
+        "verse": "1",
+        "pairs": [
+          {
+            "en": "O come let us adore Him!",
+            "zh": "齊來崇拜我救主"
+          },
+          {
+            "en": "Christ the Lord.",
+            "zh": "耶穌基督"
+          }
+        ],
+        "source_slide": 165
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "en": "Sing, choirs of angels,",
+            "zh": "天使詩班歌唱"
+          },
+          {
+            "en": "sing in exaltation!",
+            "zh": "頌聲喜樂洋洋"
+          }
+        ],
+        "source_slide": 166
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "en": "Sing, all ye citizens",
+            "zh": "光明眾天軍"
+          },
+          {
+            "en": "of heav’n above.",
+            "zh": "都來高聲頌揚"
+          }
+        ],
+        "source_slide": 167
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "en": "Glory to God,",
+            "zh": "在至高之處"
+          },
+          {
+            "en": "all glory in the highest.",
+            "zh": "榮耀歸於真神"
+          }
+        ],
+        "source_slide": 168
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "en": "O come, let us adore Him!",
+            "zh": "齊來崇拜我救主"
+          },
+          {
+            "en": "O come, let us adore Him!",
+            "zh": "齊來崇拜我救主"
+          }
+        ],
+        "source_slide": 169
+      },
+      {
+        "verse": "2",
+        "pairs": [
+          {
+            "en": "O come, let us adore Him,",
+            "zh": "齊來崇拜我救主"
+          },
+          {
+            "en": "Christ the Lord!",
+            "zh": "耶穌基督"
+          }
+        ],
+        "source_slide": 170
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "en": "Yea, Lord, we greet Thee,",
+            "zh": "我眾虔誠恭賀"
+          },
+          {
+            "en": "born this happy morning,",
+            "zh": "救主今日降生"
+          }
+        ],
+        "source_slide": 171
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "en": "Jesus, to Thee",
+            "zh": "榮耀 眾榮耀"
+          },
+          {
+            "en": "be all glory giv’n!",
+            "zh": "全歸於主聖名"
+          }
+        ],
+        "source_slide": 172
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "en": "Word of the Father,",
+            "zh": "大哉父真道"
+          },
+          {
+            "en": "Now in flesh appearing!",
+            "zh": "在肉身中顯明"
+          }
+        ],
+        "source_slide": 173
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "en": "O come let us adore Him!",
+            "zh": "齊來崇拜我救主"
+          },
+          {
+            "en": "O come let us adore Him!",
+            "zh": "齊來崇拜我救主"
+          }
+        ],
+        "source_slide": 174
+      },
+      {
+        "verse": "3",
+        "pairs": [
+          {
+            "en": "O come let us adore Him!",
+            "zh": "齊來崇拜我救主"
+          },
+          {
+            "en": "Christ the Lord!",
+            "zh": "耶穌基督"
+          }
+        ],
+        "source_slide": 175
+      }
+    ],
+    "silent": [
+      {
+        "verse": "1",
+        "lines": [
+          "Silent night, holy night,",
+          "All is calm, all is bright",
+          "Round yon virgin mother and child.",
+          "Holy infant so tender and mild,",
+          "Sleep in heavenly peace,",
+          "Sleep in heavenly peace."
+        ]
+      },
+      {
+        "verse": "2",
+        "lines": [
+          "Silent night, holy night,",
+          "Shepherds quake at the sight.",
+          "Glories stream from heaven afar,",
+          "Heavenly hosts sing alleluia;",
+          "Christ, the Savior, is born!",
+          "Christ, the Savior, is born!"
+        ]
+      },
+      {
+        "verse": "3",
+        "lines": [
+          "Silent night, holy night,",
+          "Son of God, love’s pure light.",
+          "Radiant beams from Thy holy face,",
+          "With the dawn of redeeming grace,",
+          "Jesus, Lord, at Thy birth,",
+          "Jesus, Lord, at Thy birth."
+        ]
+      }
+    ]
+  },
+  "scriptures": {
+    "以賽亞書9:6-7": {
+      "label": "以賽亞書 / Isaiah 9:6–7",
+      "verses": [
+        {
+          "verse": 6,
+          "zh": "因有一嬰孩為我們而生； 有一子賜給我們。 政權必擔在他的肩頭上； 他名稱為「奇妙策士、全能的神、永在的父、和平的君」。",
+          "en": "For to us a child is born, to us a son is given; and the government shall be upon his shoulder, and his name shall be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace."
+        },
+        {
+          "verse": 7,
+          "zh": "他的政權與平安必加增無窮。 他必在大衛的寶座上治理他的國， 以公平公義使國堅定穩固， 從今直到永遠。 萬軍之耶和華的熱心必成就這事。",
+          "en": "Of the increase of his government and of peace there will be no end, on the throne of David and over his kingdom, to establish it and to uphold it with justice and with righteousness from this time forth and forevermore. The zeal of the LORD of hosts will do this."
+        }
+      ],
+      "english_translation": "ESV",
+      "chinese_translation": "和合本",
+      "source_url": "User-provided ESV text in chat"
+    },
+    "路加福音1:26-38": {
+      "label": "路加福音 / Luke 1:26–38",
+      "verses": [
+        {
+          "verse": 26,
+          "zh": "到了第六個月，天使加百列奉神的差遣往加利利的一座城去（這城名叫拿撒勒），",
+          "en": "In the sixth month the angel Gabriel was sent from God to a city of Galilee named Nazareth,"
+        },
+        {
+          "verse": 27,
+          "zh": "到一個童女那裏，是已經許配大衛家的一個人，名叫約瑟。童女的名字叫馬利亞；",
+          "en": "to a virgin betrothed to a man whose name was Joseph, of the house of David. And the virgin's name was Mary."
+        },
+        {
+          "verse": 28,
+          "zh": "天使進去，對她說：「蒙大恩的女子，我問你安，主和你同在了！」",
+          "en": "And he came to her and said, \"Greetings, O favored one, the Lord is with you!\""
+        },
+        {
+          "verse": 29,
+          "zh": "馬利亞因這話就很驚慌，又反覆思想這樣問安是甚麼意思。",
+          "en": "But she was greatly troubled at the saying, and tried to discern what sort of greeting this might be."
+        },
+        {
+          "verse": 30,
+          "zh": "天使對她說：「馬利亞，不要怕！你在神面前已經蒙恩了。",
+          "en": "And the angel said to her, \"Do not be afraid, Mary, for you have found favor with God."
+        },
+        {
+          "verse": 31,
+          "zh": "你要懷孕生子，可以給他起名叫耶穌。",
+          "en": "And behold, you will conceive in your womb and bear a son, and you shall call his name Jesus."
+        },
+        {
+          "verse": 32,
+          "zh": "他要為大，稱為至高者的兒子；主神要把他祖大衛的位給他。",
+          "en": "He will be great and will be called the Son of the Most High. And the Lord God will give to him the throne of his father David,"
+        },
+        {
+          "verse": 33,
+          "zh": "他要作雅各家的王，直到永遠；他的國也沒有窮盡。」",
+          "en": "and he will reign over the house of Jacob forever, and of his kingdom there will be no end.\""
+        },
+        {
+          "verse": 34,
+          "zh": "馬利亞對天使說：「我沒有出嫁，怎麼有這事呢？」",
+          "en": "And Mary said to the angel, \"How will this be, since I am a virgin?\""
+        },
+        {
+          "verse": 35,
+          "zh": "天使回答說：「聖靈要臨到你身上，至高者的能力要蔭庇你，因此所要生的聖者必稱為神的兒子 （或譯：所要生的，必稱為聖，稱為神的兒子）。",
+          "en": "And the angel answered her, \"The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God."
+        },
+        {
+          "verse": 36,
+          "zh": "況且你的親戚伊利莎白，在年老的時候也懷了男胎，就是那素來稱為不生育的，現在有孕六個月了。",
+          "en": "And behold, your relative Elizabeth in her old age has also conceived a son, and this is the sixth month with her who was called barren."
+        },
+        {
+          "verse": 37,
+          "zh": "因為，出於神的話，沒有一句不帶能力的。」",
+          "en": "For nothing will be impossible with God.\""
+        },
+        {
+          "verse": 38,
+          "zh": "馬利亞說：「我是主的使女，情願照你的話成就在我身上。」天使就離開她去了。",
+          "en": "And Mary said, \"Behold, I am the servant of the Lord; let it be to me according to your word.\" And the angel departed from her."
+        }
+      ],
+      "english_translation": "ESV",
+      "chinese_translation": "和合本",
+      "source_url": "User-provided ESV text in chat"
+    },
+    "路加福音1:46-56": {
+      "label": "路加福音 / Luke 1:46–56",
+      "verses": [
+        {
+          "verse": 46,
+          "zh": "馬利亞說： 我心尊主為大；",
+          "en": "And Mary said, \"My soul magnifies the Lord,"
+        },
+        {
+          "verse": 47,
+          "zh": "我靈以神我的救主為樂；",
+          "en": "and my spirit rejoices in God my Savior,"
+        },
+        {
+          "verse": 48,
+          "zh": "因為他顧念他使女的卑微； 從今以後， 萬代要稱我有福。",
+          "en": "for he has looked on the humble estate of his servant. For behold, from now on all generations will call me blessed;"
+        },
+        {
+          "verse": 49,
+          "zh": "那有權能的，為我成就了大事； 他的名為聖。",
+          "en": "for he who is mighty has done great things for me, and holy is his name."
+        },
+        {
+          "verse": 50,
+          "zh": "他憐憫敬畏他的人， 直到世世代代。",
+          "en": "And his mercy is for those who fear him from generation to generation."
+        },
+        {
+          "verse": 51,
+          "zh": "他用膀臂施展大能； 那狂傲的人正心裏妄想就被他趕散了。",
+          "en": "He has shown strength with his arm; he has scattered the proud in the thoughts of their hearts;"
+        },
+        {
+          "verse": 52,
+          "zh": "他叫有權柄的失位， 叫卑賤的升高；",
+          "en": "he has brought down the mighty from their thrones and exalted those of humble estate;"
+        },
+        {
+          "verse": 53,
+          "zh": "叫飢餓的得飽美食， 叫富足的空手回去。",
+          "en": "he has filled the hungry with good things, and the rich he has sent away empty."
+        },
+        {
+          "verse": 54,
+          "zh": "他扶助了他的僕人以色列，",
+          "en": "He has helped his servant Israel, in remembrance of his mercy,"
+        },
+        {
+          "verse": 55,
+          "zh": "為要記念亞伯拉罕和他的後裔， 施憐憫直到永遠， 正如從前對我們列祖所說的話。",
+          "en": "as he spoke to our fathers, to Abraham and to his offspring forever.\""
+        },
+        {
+          "verse": 56,
+          "zh": "馬利亞和伊利莎白同住，約有三個月，就回家去了。",
+          "en": "And Mary remained with her about three months and returned to her home."
+        }
+      ],
+      "english_translation": "ESV",
+      "chinese_translation": "和合本",
+      "source_url": "User-provided ESV text in chat"
+    },
+    "路加福音2:8-20": {
+      "label": "路加福音 / Luke 2:8–20",
+      "verses": [
+        {
+          "verse": 8,
+          "zh": "在伯利恆之野地裏有牧羊的人，夜間按着更次看守羊群。",
+          "en": "And in the same region there were shepherds out in the field, keeping watch over their flock by night."
+        },
+        {
+          "verse": 9,
+          "zh": "有主的使者站在他們旁邊，主的榮光四面照着他們；牧羊的人就甚懼怕。",
+          "en": "And an angel of the Lord appeared to them, and the glory of the Lord shone around them, and they were filled with great fear."
+        },
+        {
+          "verse": 10,
+          "zh": "那天使對他們說：「不要懼怕！我報給你們大喜的信息，是關乎萬民的；",
+          "en": "And the angel said to them, \"Fear not, for behold, I bring you good news of great joy that will be for all the people."
+        },
+        {
+          "verse": 11,
+          "zh": "因今天在大衛的城裏，為你們生了救主，就是主基督。",
+          "en": "For unto you is born this day in the city of David a Savior, who is Christ the Lord."
+        },
+        {
+          "verse": 12,
+          "zh": "你們要看見一個嬰孩，包着布，臥在馬槽裏，那就是記號了。」",
+          "en": "And this will be a sign for you: you will find a baby wrapped in swaddling cloths and lying in a manger.\""
+        },
+        {
+          "verse": 13,
+          "zh": "忽然，有一大隊天兵同那天使讚美神說：",
+          "en": "And suddenly there was with the angel a multitude of the heavenly host praising God and saying,"
+        },
+        {
+          "verse": 14,
+          "zh": "在至高之處榮耀歸與神！ 在地上平安歸與他所喜悅的人 （有古卷：喜悅歸與人）！",
+          "en": "\"Glory to God in the highest, and on earth peace among those with whom he is pleased!\""
+        },
+        {
+          "verse": 15,
+          "zh": "眾天使離開他們，升天去了。牧羊的人彼此說：「我們往伯利恆去，看看所成的事，就是主所指示我們的。」",
+          "en": "When the angels went away from them into heaven, the shepherds said to one another, \"Let us go over to Bethlehem and see this thing that has happened, which the Lord has made known to us.\""
+        },
+        {
+          "verse": 16,
+          "zh": "他們急忙去了，就尋見馬利亞和約瑟，又有那嬰孩臥在馬槽裏；",
+          "en": "And they went with haste and found Mary and Joseph, and the baby lying in a manger."
+        },
+        {
+          "verse": 17,
+          "zh": "既然看見，就把天使論這孩子的話傳開了。",
+          "en": "And when they saw it, they made known the saying that had been told them concerning this child."
+        },
+        {
+          "verse": 18,
+          "zh": "凡聽見的，就詫異牧羊之人對他們所說的話。",
+          "en": "And all who heard it wondered at what the shepherds told them."
+        },
+        {
+          "verse": 19,
+          "zh": "馬利亞卻把這一切的事存在心裏，反覆思想。",
+          "en": "But Mary treasured up all these things, pondering them in her heart."
+        },
+        {
+          "verse": 20,
+          "zh": "牧羊的人回去了，因所聽見所看見的一切事，正如天使向他們所說的，就歸榮耀與神，讚美他。",
+          "en": "And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them."
+        }
+      ],
+      "english_translation": "ESV",
+      "chinese_translation": "和合本",
+      "source_url": "User-provided ESV text in chat"
+    }
+  },
+  "sources": {
+    "2019": "/Users/claw/Downloads/2019-12-24_Xmas_v3 Revised.pptx",
+    "2024": "/Users/claw/Downloads/12-24-2024  worship_slides.key"
+  },
+  "source_transcription_corrections": [
+    "O Holy Night: blow → bow; Sang → Sent; down → dawn; 宣傅 → 宣傳. Checked against supplied 2019 deck.",
+    "O Come, All Ye Faithful: restored omitted this in born this happy morning, confirmed against the local standard hymn resource."
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "title_zh": "山景城中國基督教會 聖誕夜崇拜",
+  "title_en": "MVCCC Christmas Eve Worship",
+  "date": "2026-12-24",
+  "time": "19:00",
+  "template": "mvccc_master_christmas.pptx",
+  "lyric_display": "bilingual_same_slide",
+  "cue_display": "large_verse_and_page_labels_with_Chinese_English_labels",
+  "source_deck": "/Users/claw/Downloads/12-24-2024  worship_slides.key",
+  "items": [
+    {
+      "type": "section",
+      "zh": "序樂",
+      "en": "Prelude"
+    },
+    {
+      "type": "song",
+      "number": 138,
+      "zh": "平安夜，聖善夜",
+      "en": "Silent Night, Holy Night",
+      "performer": "Children Choir / 兒童詩班",
+      "language": "English",
+      "verses": "1,2,3",
+      "asset_key": "silent"
+    },
+    {
+      "type": "song",
+      "zh": "有一件禮物",
+      "en": "A Gift",
+      "performer": "Children Choir / 兒童詩班",
+      "language": "zh-pinyin",
+      "lyrics_status": "provided",
+      "resource": "processed/mvccc/有一件禮物.md",
+      "pinyin_position": "above"
+    },
+    {
+      "type": "scripture",
+      "zh": "宣召",
+      "en": "Call to Worship",
+      "citation": "以賽亞書9:6-7",
+      "reader": "劉剛"
+    },
+    {
+      "type": "song",
+      "number": 123,
+      "zh": "是何嬰孩",
+      "en": "What Child Is This",
+      "performer": "Congregation / 會眾",
+      "verses": "all",
+      "asset_key": "what_child"
+    },
+    {
+      "type": "song",
+      "number": 119,
+      "zh": "聽啊，天使高聲唱",
+      "en": "Hark! The Herald Angels Sing",
+      "performer": "Congregation / 會眾",
+      "verses": "all",
+      "asset_key": "hark"
+    },
+    {
+      "type": "scripture",
+      "zh": "讀經（1）",
+      "en": "Scripture Reading (1)",
+      "citation": "路加福音1:26-38",
+      "reader": "Martin Scaiano",
+      "reuse_2024_slides": [
+        26,
+        38
+      ]
+    },
+    {
+      "type": "song",
+      "number": 139,
+      "zh": "啊！聖善夜",
+      "en": "O Holy Night",
+      "performer": "Congregation / 會眾",
+      "reuse_2024_slides": [
+        75,
+        87
+      ],
+      "arrangement_status": "review_2024_intro_and_three_verses",
+      "asset_key": "o_holy_night"
+    },
+    {
+      "type": "scripture",
+      "zh": "讀經（2）",
+      "en": "Scripture Reading (2)",
+      "citation": "路加福音1:46-56",
+      "reader": "羅劍"
+    },
+    {
+      "type": "song",
+      "zh": "齊來敬拜",
+      "en": "Come and Worship Medley",
+      "performer": "Choir / 詩班",
+      "lyrics_status": "provided",
+      "language": "bilingual",
+      "resource": "processed/mvccc/齊來敬拜組曲_中英.md"
+    },
+    {
+      "type": "scripture",
+      "zh": "讀經（3）",
+      "en": "Scripture Reading (3)",
+      "citation": "路加福音2:8-20",
+      "reader": "Vincent Lao",
+      "reuse_2024_slides": [
+        89,
+        99
+      ]
+    },
+    {
+      "type": "song",
+      "zh": "來屈身敬拜",
+      "en": "Come, Let Us Worship and Bow Down",
+      "performer": "Choir / 詩班",
+      "lyrics_status": "provided",
+      "language": "bilingual",
+      "resource": "processed/mvccc/來屈身敬拜_中英.md"
+    },
+    {
+      "type": "sermon",
+      "zh": "被主使用的人",
+      "en": "Used by the Lord",
+      "speaker_zh": "孫通牧師",
+      "speaker_en": "Rev. William Sun"
+    },
+    {
+      "type": "song",
+      "number": 136,
+      "zh": "齊來宗主信徒",
+      "en": "O Come, All Ye Faithful",
+      "performer": "Choir + Chinese and English Young Fellowship / 詩班＋中英文青年團契",
+      "arrangement_status": "source_confirmed",
+      "source_deck": "/Users/claw/Downloads/2019-12-24_Xmas_v3 Revised.pptx",
+      "reuse_2019_slides": [
+        161,
+        175
+      ],
+      "resource": "processed/mvccc/136_齊來崇拜_中英.md",
+      "asset_key": "faithful"
+    },
+    {
+      "type": "song",
+      "number": 117,
+      "zh": "普世歡騰",
+      "en": "Joy to the World",
+      "performer": "Congregation / 會眾",
+      "verses": "all",
+      "reuse_2024_slides": [
+        133,
+        144
+      ],
+      "asset_key": "joy"
+    },
+    {
+      "type": "section",
+      "zh": "祝福",
+      "en": "Benediction",
+      "leader": "孫通牧師 / Rev. William Sun"
+    },
+    {
+      "type": "section",
+      "zh": "報告",
+      "en": "Announcements",
+      "leader": "劉剛"
+    },
+    {
+      "type": "section",
+      "zh": "結束音樂",
+      "en": "Postlude"
+    }
+  ],
+  "assets": "services/2026-12-24-assets.json",
+  "english_scripture_translation": "ESV",
+  "show_time_on_cover": false,
+  "show_language_labels": false,
+  "show_reader_names": false,
+  "show_leader_names": false,
+  "scripture_verse_numbers": "inline",
+  "show_scripture_translation_footer": false,
+  "requested_english_scripture_translation": "ESV",
+  "esv_status": "user_provided_text_applied",
+  "lyric_chinese_font_size": 48,
+  "lyric_english_font_size": 36,
+  "maximize_lyric_fonts": true,
+  "consistent_song_fonts": true
+}
